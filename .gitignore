@@ -1,0 +1,69 @@
+# --- Private / review-only material (kept locally, not published) ---
+PIC/
+linkedin/
+reports/
+_backup/
+# Screenshots, diagrams and all standalone images (kept locally, not published;
+# the screenshot evidence is embedded in docs/Project_Documentation.pdf)
+screenshots/
+diagrams/
+docs/Screenshot_Index.md
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.gif
+*.GIF
+*.svg
+*.SVG
+*.webp
+*.WEBP
+
+# --- Virtual machine files (never commit) ---
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow2
+*.ova
+*.ovf
+*.vbox
+*.vbox-prev
+*.sav
+*.nvram
+*.iso
+Logs/
+Snapshots/
+
+# --- Installers and archives ---
+*.msi
+*.exe
+*.deb
+*.rpm
+*.tgz
+*.tar.gz
+*.zip
+
+# --- Splunk / config that may hold secrets ---
+*.pem
+*.key
+*.crt
+passwd
+splunk.secret
+server.conf
+authentication.conf
+*.env
+.env*
+
+# --- Logs / OS / editor noise ---
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
+*.bak
+.vscode/
+.idea/

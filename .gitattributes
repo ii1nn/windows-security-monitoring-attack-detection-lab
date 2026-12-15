@@ -1,0 +1,3 @@
+# Normalize text files; never apply line-ending conversion to the PDF report
+* text=auto
+*.pdf binary

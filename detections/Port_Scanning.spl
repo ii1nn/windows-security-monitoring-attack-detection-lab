@@ -1,0 +1,7 @@
+```SOC - Port Scanning Detection
+Data: Windows Security Event ID 5157 (WFP blocked connection; requires auditpol Filtering Platform Connection failure auditing)
+Lab threshold: >= 2 distinct destination ports per source per 1 minute. Tune for production. Alert: cron * * * * *, last 15 min, results > 0, Medium. MITRE ATT&CK T1046```
+index=main host="SOC-Windows" EventCode=5157
+| bin _time span=1m
+| stats dc(Destination_Port) as Unique_Ports by _time Source_Address
+| where Unique_Ports >= 2

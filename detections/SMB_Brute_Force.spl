@@ -1,0 +1,8 @@
+```SOC - SMB Brute Force Detection
+Data: Windows Security Event ID 4625 (failed logon)
+Lab threshold: >= 2 failures per source per 5 minutes; scoped to lab attacker 192.168.56.102. Tune for production. MITRE ATT&CK T1110```
+index=main EventCode=4625
+| search Source_Network_Address="192.168.56.102"
+| bin _time span=5m
+| stats count as Failed_Attempts by _time Source_Network_Address
+| where Failed_Attempts >= 2
